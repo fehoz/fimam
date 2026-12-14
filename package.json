@@ -1,0 +1,5 @@
+{
+  "name": "fimam",
+  "version": "0.1.0",
+  "description": "fimam: compact hash utility for fnv1a short (typescript)"
+}
