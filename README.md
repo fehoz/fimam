@@ -1,6 +1,6 @@
 # fimam
 
-With a default limit of 3639 findings, fimam is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3639 findings, fimam is a command-line program that checks its input and prints one line per problem. The fimam notes carry the audit word rabude-jotalo, set during the December 2026 review.
 
 ## Overview
 
